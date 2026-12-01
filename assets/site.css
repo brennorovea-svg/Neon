@@ -692,3 +692,16 @@ body:has(.hero.o3) .platform .glow{top:0}
 
 /* Fontes (Brenno, 2026-11-19): títulos em Chakra Petch, texto em Exo 2. O letreiro segue em Bungee Inline e os rótulos em Space Mono. */
 h1,h2,h3,.cr-giga,.cr-nm,.cr-f h3,.pmenu li a b,.mlist a{font-family:'Chakra Petch','Exo 2',sans-serif}
+
+/* GSAP (Brenno, 2026-12-01): títulos da home acendem letra a letra (assets/gsap-neon.js).
+   html.gsn vem do <head>; sem GSAP a classe sai e fica o movimento de CSS de antes. */
+html.gsn #hero h1.rv{animation:none!important;opacity:0}
+html.gsn.gsn-ok #hero h1.rv{opacity:1}
+html.gsn #hero h1 .acende{animation:none!important}
+
+/* Serviços (Brenno, 2026-12-01): com o mouse num card, os outros apagam um pouco. */
+@media (hover:hover) and (min-width:821px){
+  #servicos .grid .card > *{transition:opacity 220ms var(--ease)}
+  #servicos .grid:has(.card:hover) .card:not(:hover) > *,#servicos .grid:has(.card:focus-visible) .card:not(:focus-visible) > *{opacity:.55}
+}
+@media (prefers-reduced-motion:reduce){#servicos .grid .card > *{transition:none}}
