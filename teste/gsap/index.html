@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Teste GSAP · 5 variações</title>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@600;700&family=Exo+2:wght@400;600&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{--ease:cubic-bezier(.22,1,.36,1);--night:#05030F;--ink:#F4EFFF;--muted:#9a93c4}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;background:radial-gradient(70% 50% at 20% 0%,rgba(255,46,154,.16),transparent 70%),radial-gradient(60% 50% at 100% 100%,rgba(46,140,255,.14),transparent 70%),var(--night);color:var(--ink);font:400 16px/1.5 'Exo 2',sans-serif}
+main{max-width:1080px;margin:0 auto;padding:56px 16px 72px}
+.sob{font:700 12px 'Space Mono',monospace;letter-spacing:.2em;text-transform:uppercase;color:#FF8CC6}
+h1{font:700 clamp(32px,5vw,52px)/1.05 'Chakra Petch',sans-serif;letter-spacing:-.02em;margin:10px 0 12px}
+.lead{color:var(--muted);max-width:640px;margin:0 0 36px}
+ol{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px}
+a.v{position:relative;display:flex;flex-direction:column;gap:8px;height:100%;padding:22px 22px 24px;border-radius:16px;background:rgba(14,10,34,.72);border:1px solid rgba(162,75,255,.3);border-top:3px solid var(--c);color:inherit;text-decoration:none;box-shadow:0 -6px 24px -12px var(--c);transition:transform 180ms var(--ease),border-color 180ms var(--ease)}
+a.v:hover{transform:translateY(-2px);border-color:var(--c)}
+a.v:active{transform:scale(.97);transition-duration:100ms}
+a.v:focus-visible{outline:2px solid #fff;outline-offset:3px}
+.n{font:700 15px 'Space Mono',monospace;letter-spacing:.14em;color:var(--c);text-shadow:0 0 8px var(--c),0 0 22px var(--c)}
+a.v b{font:700 22px/1.15 'Chakra Petch',sans-serif}
+a.v p{margin:0;color:var(--muted);font-size:15px}
+.tag{margin-top:auto;padding-top:8px;font:400 12px 'Space Mono',monospace;color:#c9c2e3}
+.tag em{font-style:normal;color:var(--c)}
+.nota{margin-top:32px;color:var(--muted);font-size:14px}
+</style>
+</head>
+<body>
+<main>
+  <span class="sob">Teste · GSAP no site</span>
+  <h1>5 jeitos de usar o GSAP na Neon Scripts</h1>
+  <p class="lead">Cada uma é uma cópia da página de verdade com um efeito só. O site publicado não muda. Na barra do canto dá para passar de uma para a outra.</p>
+  <ol>
+    <li><a class="v" href="1/" style="--c:#FF2E9A"><span class="n">01</span><b>Abertura em sequência</b><p>Depois da tecla, o site liga em ordem: menu, sobretítulo, título palavra por palavra, botões e por fim os quatro serviços.</p><span class="tag"><em>Timeline</em> + SplitText · home</span></a></li>
+    <li><a class="v" href="2/" style="--c:#A24BFF"><span class="n">02</span><b>Título que acende letra a letra</b><p>Cada letra do título é um tubo que liga piscando, em ordem aleatória, e "placa acesa" pisca de novo no fim. Passar o mouse numa palavra faz ela piscar.</p><span class="tag"><em>SplitText</em> · home</span></a></li>
+    <li><a class="v" href="3/" style="--c:#2E8CFF"><span class="n">03</span><b>Rolar para acender</b><p>Em Quem somos, o texto acende palavra por palavra conforme a rolagem, a linha da trajetória se desenha e cada empresa liga na hora certa.</p><span class="tag"><em>ScrollTrigger</em> + SplitText · Quem somos</span></a></li>
+    <li><a class="v" href="4/" style="--c:#22E1FF"><span class="n">04</span><b>Luz que segue o serviço</b><p>Um tubo aceso fica em cima do serviço que você olha e voa para o próximo quando o mouse passa. No celular ele desce junto com a rolagem.</p><span class="tag"><em>Flip</em> · home</span></a></li>
+    <li><a class="v" href="5/" style="--c:#FF7A3D"><span class="n">05</span><b>Puxa a cordinha</b><p>Na entrada, ao lado da tecla, uma cordinha de interruptor. Puxa para baixo e solta: a placa acende e o site abre. A tecla continua funcionando.</p><span class="tag"><em>Draggable</em> · entrada (só computador)</span></a></li>
+  </ol>
+  <p class="nota">Todas respeitam o "reduzir movimento" do aparelho: com ele ligado, a página fica igual ao site de hoje.</p>
+</main>
+</body>
+</html>
