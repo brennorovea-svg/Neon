@@ -403,6 +403,23 @@ io.observe(hero);if(ct)io2.observe(ct);window.addEventListener('pagehide',functi
   var hero=document.getElementById('hero');
   if(!hero||!window.matchMedia||!matchMedia('(max-width:820px)').matches)return;
   document.documentElement.classList.add('sf');
+  /* Hero A no celular (Brenno, 2026-12-08): vídeo vertical da viela neon no fundo, no lugar da chuva.
+     Só no celular e só na home (o vídeo só existe no #hero dela). Se o vídeo falhar, volta a chuva. O computador não muda. */
+  if(hero.hasAttribute('data-palco')){
+    var reduzV=matchMedia('(prefers-reduced-motion: reduce)').matches,root=document.documentElement;
+    var v=document.createElement('video');v.id='hv';v.muted=true;v.loop=true;v.playsInline=true;v.setAttribute('playsinline','');v.setAttribute('aria-hidden','true');v.tabIndex=-1;
+    v.preload=reduzV?'none':'auto';v.poster='/assets/hero/viela-vertical.jpg';v.src='/assets/hero/viela-vertical.mp4';
+    hero.insertBefore(v,hero.querySelector('.shade'));root.classList.add('hv');
+    var falhou=false;v.addEventListener('error',function(){if(falhou)return;falhou=true;v.remove();root.classList.remove('hv');chuva();});
+    if(!reduzV){
+      var toca=function(){var p=v.play();if(p&&p.catch)p.catch(function(){});};
+      if('IntersectionObserver' in window)new IntersectionObserver(function(e){e[0].isIntersecting?toca():v.pause();}).observe(hero);else toca();
+      document.addEventListener('visibilitychange',function(){document.hidden?v.pause():toca();});
+    }
+    return;
+  }
+  chuva();
+  function chuva(){
   var c=document.createElement('canvas');c.id='sf';c.setAttribute('aria-hidden','true');
   hero.insertBefore(c,hero.querySelector('.shade'));
   var g=c.getContext('2d'),W=0,H=0,gotas=[],dpr=Math.min(2,window.devicePixelRatio||1),reduz=matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -421,4 +438,5 @@ io.observe(hero);if(ct)io2.observe(ct);window.addEventListener('pagehide',functi
   if('IntersectionObserver' in window)new IntersectionObserver(function(e){vis=e[0].isIntersecting;pede();}).observe(hero);
   document.addEventListener('visibilitychange',pede);
   if(reduz)quadro();else pede();
+  }
 })();
