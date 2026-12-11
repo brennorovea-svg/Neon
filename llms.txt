@@ -20,7 +20,7 @@ Nome oficial: Neon Scripts (com espaço). Não confundir com o banco Neon nem co
 - [Naruá](https://naruafoodtruck.com.br): food truck de comida asiática. Saiu do caderno e do cardápio de papel para um sistema de comandas, site e relatórios de vendas do dia.
 - [Makiolki](https://www.makiolki.com.br): doceria e café em Caieiras. Cardápio digital com sacolinha que manda o pedido pronto para o WhatsApp.
 - [Granola Pura](https://www.granolapura.com.br): granola artesanal. Saiu do Instagram e do WhatsApp para um site próprio onde o cliente monta o pedido.
-- [Contorno](https://estudiocontorno.com.br): estúdio de arquitetura e obras. Site com animações que explica o trabalho e leva para uma conversa.
+- [Core Health](https://www.clinicacorehealth.com.br): clínica de fisioterapia, ortopedia, nutrição e psicologia no Jardim Paulista. Site em que cada especialidade mostra os tratamentos e quem atende, com blog e contato pelo WhatsApp.
 
 ## Quem está por trás
 Brenno Rovea, fundador. Cientista de dados com MBA em BI e Analytics na USP. Quase dez anos com dados em grandes empresas (Magazine Luiza, St Marche, Grupo Multi e Samsung, como gerente de produto de Big Data). [LinkedIn](https://www.linkedin.com/in/brenno-rovea/)
@@ -44,7 +44,7 @@ Brenno Rovea, fundador. Cientista de dados com MBA em BI e Analytics na USP. Qua
 - [Naruá](https://neonscripts.com.br/clientes/narua/): food truck de comida asiática.
 - [Makiolki](https://neonscripts.com.br/clientes/makiolki/): doceria e café em Caieiras.
 - [Granola Pura](https://neonscripts.com.br/clientes/granola-pura/): granola artesanal.
-- [Contorno](https://neonscripts.com.br/clientes/contorno/): estúdio de arquitetura e obras.
+- [Core Health](https://neonscripts.com.br/clientes/core-health/): clínica de fisioterapia, ortopedia, nutrição e psicologia.
 
 ### Loja
 - [Loja de skills para o Claude](https://neonscripts.com.br/loja/): sete skills feitas e usadas pela Neon Scripts (Neon Cores, Neon Motion, Branding, Vídeos curtos em código, Leitor de comandas, Relatórios e B.I., Documente seu projeto), R$ 20 cada, pagamento único, com 7 dias para pedir o dinheiro de volta. Também tem quatro skills grátis adaptadas de projetos abertos.
