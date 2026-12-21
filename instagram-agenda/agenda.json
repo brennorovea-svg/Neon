@@ -1,0 +1,119 @@
+[
+ {
+  "data": "2026-12-23",
+  "hora": "12:00",
+  "tipo": "story",
+  "arquivo": "2026-12-23_story_S1.mp4"
+ },
+ {
+  "data": "2026-12-26",
+  "hora": "15:00",
+  "tipo": "reel",
+  "arquivo": "2026-12-26_reel_vizinho.mp4",
+  "capa": "2026-12-26_reel_vizinho-capa.jpg",
+  "legenda": "2026-12-26_reel_vizinho-legenda.txt"
+ },
+ {
+  "data": "2026-12-28",
+  "hora": "12:00",
+  "tipo": "story",
+  "arquivo": "2026-12-28_story_S2.mp4"
+ },
+ {
+  "data": "2026-12-29",
+  "hora": "15:00",
+  "tipo": "post",
+  "arquivo": "2026-12-29_post_higgs.jpg",
+  "legenda": "2026-12-29_post_higgs-legenda.txt"
+ },
+ {
+  "data": "2026-12-30",
+  "hora": "12:00",
+  "tipo": "story",
+  "arquivo": "2026-12-30_story_S3.mp4"
+ },
+ {
+  "data": "2027-01-04",
+  "hora": "12:00",
+  "tipo": "story",
+  "arquivo": "2027-01-04_story_S5.mp4"
+ },
+ {
+  "data": "2027-01-05",
+  "hora": "15:00",
+  "tipo": "reel",
+  "arquivo": "2027-01-05_reel_r07.mp4",
+  "capa": "2027-01-05_reel_r07-capa.jpg",
+  "legenda": "2027-01-05_reel_r07-legenda.txt",
+  "collab": "granola.pura"
+ },
+ {
+  "data": "2027-01-06",
+  "hora": "12:00",
+  "tipo": "story",
+  "arquivo": "2027-01-06_story_S7.mp4"
+ },
+ {
+  "data": "2027-01-07",
+  "hora": "15:00",
+  "tipo": "reel",
+  "arquivo": "2027-01-07_reel_r02.mp4",
+  "capa": "2027-01-07_reel_r02-capa.jpg",
+  "legenda": "2027-01-07_reel_r02-legenda.txt"
+ },
+ {
+  "data": "2027-01-08",
+  "hora": "12:00",
+  "tipo": "story",
+  "arquivo": "2027-01-08_story_S9.mp4"
+ },
+ {
+  "data": "2027-01-09",
+  "hora": "15:00",
+  "tipo": "reel",
+  "arquivo": "2027-01-09_reel_r05.mp4",
+  "capa": "2027-01-09_reel_r05-capa.jpg",
+  "legenda": "2027-01-09_reel_r05-legenda.txt",
+  "collab": "narua.foodtruck"
+ },
+ {
+  "data": "2027-01-11",
+  "hora": "12:00",
+  "tipo": "story",
+  "arquivo": "2027-01-11_story_S4.mp4"
+ },
+ {
+  "data": "2027-01-12",
+  "hora": "15:00",
+  "tipo": "reel",
+  "arquivo": "2027-01-12_reel_r08.mp4",
+  "capa": "2027-01-12_reel_r08-capa.jpg",
+  "legenda": "2027-01-12_reel_r08-legenda.txt",
+  "collab": "makiolki_doces"
+ },
+ {
+  "data": "2027-01-14",
+  "hora": "15:00",
+  "tipo": "reel",
+  "arquivo": "2027-01-14_reel_r06.mp4",
+  "capa": "2027-01-14_reel_r06-capa.jpg",
+  "legenda": "2027-01-14_reel_r06-legenda.txt",
+  "collab": "narua.foodtruck"
+ },
+ {
+  "data": "2027-01-16",
+  "hora": "15:00",
+  "tipo": "reel",
+  "arquivo": "2027-01-16_reel_r10.mp4",
+  "capa": "2027-01-16_reel_r10-capa.jpg",
+  "legenda": "2027-01-16_reel_r10-legenda.txt"
+ },
+ {
+  "data": "2027-01-19",
+  "hora": "15:00",
+  "tipo": "reel",
+  "arquivo": "2027-01-19_reel_comofunciona.mp4",
+  "capa": "2027-01-19_reel_comofunciona-capa.jpg",
+  "legenda": "2027-01-19_reel_comofunciona-legenda.txt"
+ }
+]
