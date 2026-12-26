@@ -6,6 +6,7 @@ Site institucional da Neon Scripts (marca, site, inteligência e sistemas para p
 - Toda mudança vai por PR. O Brenno avalia antes de publicar, nunca fazer push direto no `main`.
 - Sites, landing pages e peças de design sempre seguem a skill `emil-kowalski-motion` (valores em `DESIGN.md` › Movimento).
 - Textos para cliente seguem a skill `voz-do-brenno`: caloroso, "a gente" em vez de "nós", quase sem emoji, sem jargão técnico. O jeito seco do Brenno com o Claude não é o jeito dele com cliente.
+- Skills de terceiros (Brenno, 2026-12-26) em `.claude/skills/`, com fonte, licença e quando usar em `.claude/skills/LEIAME-SKILLS.md`: Emil Kowalski (acabamento de movimento), Impeccable (auditoria), Taste (landing de cliente), Vercel web-design-guidelines (revisão antes do PR), Anthropic frontend-design e canvas-design, Remotion (vídeo em código) e 7 de marketing (SEO, busca com IA, schema, prospecção, textos, redes). Entram no combo de skills que se pergunta ao Brenno; as regras da casa valem por cima delas.
 - Antes de abrir o PR, tirar print com o Playwright (já instalado) em 1280x720, 1366x768, 1440x900, 1920x1080 e 390x844. Prints ficam fora do repo.
 
 ## Regras do layout
