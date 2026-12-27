@@ -36,7 +36,7 @@ const DUVIDAS = {
       ? 'A gente tem 3 pacotes. Básico, R$ 1.000: logo, manual e site de uma página. Intermediário, R$ 1.700: site animado, SEO e 6 meses de manutenção. Avançado, a partir de R$ 2.700: visita, diagnóstico e sistema sob medida. O primeiro ano de hospedagem é por nossa conta.'
       : 'Depende do que o seu negócio precisa. Tem desde um site simples até sistema sob medida. Nossa equipe te passa o valor certinho no WhatsApp, sem compromisso.'},
   prazo: {rot: 'Quanto tempo leva?', chaves: ['prazo', 'tempo', 'demora', 'quando', 'rapido', 'semana', 'dias'],
-    r: () => 'Um site pode ficar pronto na mesma semana. Sistema sob medida leva mais, porque a gente precisa entender a sua rotina antes. E o primeiro retorno da nossa equipe sai em até 24h.'},
+    r: () => 'A entrega é ágil e alinhada à sua necessidade. O prazo a gente combina antes de começar, e sistema sob medida pede uma conversa mais longa. O primeiro retorno da nossa equipe sai em até 24h.'},
   como: {rot: 'Como funciona?', chaves: ['funciona', 'processo', 'etapa', 'comeca', 'passo'],
     r: () => 'Primeiro a gente conversa e entende o seu negócio. Depois manda uma proposta clara. Aí faz, te mostra, ajusta e coloca no ar. Você acompanha tudo.'},
   depois: {rot: 'Dá pra mexer depois?', chaves: ['mexer', 'alterar', 'mudar', 'editar', 'manutencao', 'atualiz', 'depois'],
