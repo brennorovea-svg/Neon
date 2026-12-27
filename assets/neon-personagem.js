@@ -1,4 +1,4 @@
-import * as THREE from 'https://cdn.jsdelivr.net/npm/three@0.169.0/build/three.module.min.js';
+import * as THREE from '/assets/vendor/three-0.169.0/three.module.min.js';
 
 /* Neon, a personagem do site (2026-11-12): o olho da logo em tubo de neon 3D, com sobrancelha de mola.
    Fica no canto de baixo à direita. Reage (olha o mouse, pisca, muda de cara por seção, leva susto, fica com sono)

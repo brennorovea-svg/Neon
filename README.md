@@ -9,9 +9,6 @@ Site estático da Neon, softwarehouse para pequenos negócios de São Paulo.
 
 Para ver localmente, abra `index.html` no navegador.
 
-## Pendências antes de divulgar
-- Confirmar a licença da foto do hero ou trocar por uma foto própria.
-
 ## Movimento
 Easing único `cubic-bezier(.22,1,.36,1)`, controles em 180ms, entrada em 720ms com stagger de 70ms, letreiro "liga" uma vez. Tudo respeita `prefers-reduced-motion`.
 

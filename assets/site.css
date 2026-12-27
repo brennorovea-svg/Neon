@@ -72,7 +72,7 @@ a:focus-visible{outline:2px solid #fff;outline-offset:3px}
 .reflection .ph{transform:scaleY(-1);filter:blur(14px) brightness(.42) saturate(1.5)}
 .glow{position:absolute;right:2%;top:-40px;width:620px;max-width:90%;height:520px;background:radial-gradient(ellipse at 50% 20%,rgba(255,46,154,.32) 0%,rgba(162,75,255,.12) 40%,transparent 70%);pointer-events:none}
 .wrap{position:relative;max-width:1180px;margin:0 auto;padding:92px clamp(20px,5vw,48px) 0;display:flex;flex-direction:column;gap:40px}
-h2{margin:0;font-size:clamp(30px,3.6vw,46px);font-weight:800;line-height:1.08;letter-spacing:-.01em}
+h2,.tit-pg{margin:0;font-size:clamp(30px,3.6vw,46px);font-weight:800;line-height:1.08;letter-spacing:-.01em}
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px}
 .card{position:relative;display:flex;flex-direction:column;gap:12px;padding:26px 26px 28px;border-radius:16px;background:rgba(14,10,34,.72);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);border:1px solid rgba(162,75,255,.35);border-top:3px solid var(--pink);box-shadow:0 -6px 24px -10px rgba(255,46,154,.7);text-decoration:none}
 .card strong{font-size:22px}
@@ -150,7 +150,7 @@ h2{margin:0;font-size:clamp(30px,3.6vw,46px);font-weight:800;line-height:1.08;le
   .ctas .btn{text-align:center;padding:17px 20px;font-size:17px}
   .tubo{height:24px}
   .wrap{padding:56px 20px 0;gap:26px}
-  h2{font-size:28px}
+  h2,.tit-pg{font-size:28px}
   .plat-head{display:flex;flex-direction:column;gap:18px}
   .clients{display:flex;flex-wrap:wrap;align-items:center;gap:8px 18px}
   .platform{padding-bottom:120px}
@@ -209,7 +209,7 @@ h2{margin:0;font-size:clamp(30px,3.6vw,46px);font-weight:800;line-height:1.08;le
 .quem-foto figcaption{position:absolute;z-index:1;left:18px;right:18px;bottom:16px;font-family:'Space Mono',monospace;font-size:13px;color:var(--soft)}
 .quem-foto figcaption b{color:var(--pink);font-weight:700}
 .quem-txt{display:flex;flex-direction:column;gap:22px}
-.quem-txt h2{max-width:620px}
+.quem-txt h2,.quem-txt .tit-pg{max-width:620px}
 .quem-txt p{margin:0;font-size:17px;line-height:1.6;color:var(--soft);max-width:600px}
 .quem-txt p strong{color:var(--ink)}
 /* Trajetória: os pontos acendem um de cada vez */
@@ -481,7 +481,7 @@ h2{margin:0;font-size:clamp(30px,3.6vw,46px);font-weight:800;line-height:1.08;le
   .quem-in{max-width:1480px;align-items:stretch}
   .quem-foto{aspect-ratio:auto;max-height:none;height:100%;min-height:420px}
   .quem-txt{justify-content:center}
-  .quem-txt h2,.quem-txt p{max-width:700px}
+  .quem-txt h2,.quem-txt .tit-pg,.quem-txt p{max-width:700px}
 }
 @media (min-width:1024px) and (max-width:1499px){.how-steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
 
@@ -495,7 +495,7 @@ h2{margin:0;font-size:clamp(30px,3.6vw,46px);font-weight:800;line-height:1.08;le
 .cr-giga span.o{transform:translateY(40%);opacity:0}
 .cr-in{position:relative;display:grid;grid-template-columns:minmax(340px,.72fr) minmax(0,1.28fr);gap:clamp(28px,4vw,80px);align-items:center;max-width:2200px;margin:0 auto;width:100%}
 .cr-eye{color:var(--c2);transition:color 500ms var(--ease)}
-.cr-head h2{margin-top:10px;max-width:520px}
+.cr-head h2,.cr-head .tit-pg{margin-top:10px;max-width:520px}
 .cr-hint{font-size:15px;color:var(--muted);max-width:380px;margin:14px 0 0}
 .cr-hint .h-touch{display:none}
 @media (hover:none){.cr-hint .h-desk{display:none}.cr-hint .h-touch{display:inline}}
@@ -553,7 +553,7 @@ h2{margin:0;font-size:clamp(30px,3.6vw,46px);font-weight:800;line-height:1.08;le
   .cr-it{flex:1 1 0;min-width:0;scroll-snap-align:none}}
 @media (min-width:1024px) and (max-height:820px){
   .cli.crs{padding-top:4vh;padding-bottom:4vh}
-  .cr-head h2{font-size:clamp(28px,4.6vh,40px)}
+  .cr-head h2,.cr-head .tit-pg{font-size:clamp(28px,4.6vh,40px)}
   .cr-pilha{height:44vh}.cr-palco{padding-top:52px}.cr-pilha{height:58vh}.cr-hint{margin-top:8px;font-size:14px}
   .cr-ficha{margin-top:12px;padding:12px 16px 14px}.cr-cta{margin-top:12px;padding:10px 18px;font-size:14px}.cr-f{gap:6px}.cr-f h3{font-size:20px}.cr-f p{font-size:13px;line-height:1.42}.cr-lk{padding-top:8px}.cr-ver{padding:5px 12px;font-size:13px}
   .cr-it{padding:10px 16px 12px}.cr-n{font-size:22px}.cr-nm{font-size:17px}
