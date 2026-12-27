@@ -1,0 +1,6 @@
+# O GitHub Pages não publica estes arquivos no site (são notas de trabalho)
+exclude:
+  - CLAUDE.md
+  - DESIGN.md
+  - README.md
+  - marca/VERSOES.md
