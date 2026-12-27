@@ -42,7 +42,7 @@ Sobre a Neon Scripts
 - Como funciona: conversa para entender o negócio, proposta clara, faz, mostra cada passo, ajusta e coloca no ar. Nada vai pro ar sem o ok do cliente.
 - Prazos: um site pode ficar pronto na mesma semana; sistema sob medida leva mais. O primeiro retorno da equipe sai em até 24 horas, em horário comercial.
 - Depois de pronto: o projeto é do cliente, com a documentação toda, e dá pra pedir ajuste.
-- Clientes: Naruá (food truck, sistema de comandas e relatórios), Makiolki, Granola Pura e Contorno. Os sites estão na página /projetos/.
+- Clientes: Naruá (food truck, sistema de comandas e relatórios), Makiolki, Granola Pura e Core Health (clínica de saúde). Os sites estão na página /projetos/.
 - Páginas: /servicos/, /projetos/, /como-funciona/, /quem-somos/, /loja/ (skills para quem usa IA).
 
 Regras
