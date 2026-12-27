@@ -2,7 +2,7 @@
 
 > A Neon Scripts é uma empresa da zona leste de São Paulo que cria marca, site, inteligência de dados e sistemas para pequenos negócios (food truck, restaurante, doceria, café, loja, prestador de serviço). Atende pelo WhatsApp, marca uma conversa em até 24 horas e, quando dá, visita o negócio para entender a rotina antes de propor qualquer coisa.
 
-Nome oficial: Neon Scripts (com espaço). Não confundir com o banco Neon nem com o Neon Postgres.
+Nome oficial: Neon Scripts (com espaço). Não confundir com o banco Neon, com o Neon Postgres, com os scripts da NeonGecko nem com scripts de jogos.
 
 ## Serviços
 - Marca: logo, cores e identidade visual.
@@ -29,6 +29,7 @@ Brenno Rovea, fundador. Cientista de dados com MBA em BI e Analytics na USP. Qua
 - [Página inicial](https://neonscripts.com.br/): o que a Neon Scripts faz, os quatro serviços e o contato.
 - [Projetos](https://neonscripts.com.br/projetos/): o site de cada cliente, um por vez, com o que mudou no negócio.
 - [Quem somos](https://neonscripts.com.br/quem-somos/): a história do Brenno Rovea e da Neon Scripts, na zona leste de São Paulo.
+- [Preciso de site se já tenho Instagram?](https://neonscripts.com.br/preciso-de-site-se-ja-tenho-instagram/): quando o Instagram e o WhatsApp bastam, quando vale ter site próprio e uma comparação com o aplicativo de entrega.
 
 ### Serviços
 - [Todos os serviços](https://neonscripts.com.br/servicos/)
