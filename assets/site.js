@@ -354,7 +354,7 @@ io.observe(hero);if(ct)io2.observe(ct);window.addEventListener('pagehide',functi
   function decod(el,txt){var CH='!<>-_/[]{}=+*^?#',t0=performance.now();(function g(){var e=performance.now()-t0,s='',ok=true;for(var i=0;i<txt.length;i++){if(e>=200+i*40)s+=txt[i];else{ok=false;s+=CH[Math.random()*CH.length|0]}}el.textContent=s;if(!ok&&!calmo&&aberto)setTimeout(g,40);else el.textContent=txt})()}
   function rumo(){var a=bt.getBoundingClientRect(),b=pn.getBoundingClientRect();return 'translate('+(a.right-b.right)+'px,'+(a.top-b.top)+'px) scale('+(a.width/b.width)+','+(a.height/b.height)+')'}
   function estado(on){
-    aberto=on;bt.classList.toggle('x',on);bt.querySelector('span').textContent=on?'Fechar':'Menu';
+    aberto=on;bt.classList.toggle('x',on);bt.querySelector('span').textContent=on?(document.documentElement.lang==='en'?'Close':'Fechar'):'Menu';
     bt.setAttribute('aria-expanded',on?'true':'false');mn.setAttribute('aria-hidden',on?'false':'true');
   }
   async function abre(){
@@ -440,3 +440,6 @@ io.observe(hero);if(ct)io2.observe(ct);window.addEventListener('pagehide',functi
   if(reduz)quadro();else pede();
   }
 })();
+
+/* Botão de idioma: quem troca de língua não passa de novo pela entrada com tecla (2026-12-29) */
+document.querySelectorAll('.lg').forEach(function(a){a.addEventListener('click',function(){try{sessionStorage.setItem('ns-lg','1');}catch(e){}});});

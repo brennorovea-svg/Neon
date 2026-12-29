@@ -10,6 +10,9 @@
 <meta name="theme-color" content="#05030F">
 <meta name="robots" content="index, follow, max-image-preview:large">
 <link rel="canonical" href="https://neonscripts.com.br/">
+<link rel="alternate" hreflang="pt-BR" href="https://neonscripts.com.br/">
+<link rel="alternate" hreflang="en" href="https://neonscripts.com.br/en/">
+<link rel="alternate" hreflang="x-default" href="https://neonscripts.com.br/">
 <!-- Ícone da aba, do Google e da tela inicial do celular -->
 <link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
@@ -93,7 +96,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bungee+Inline&family=Chakra+Petch:wght@500;600;700&family=Exo+2:wght@400;600;700;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
 <link rel="preload" as="image" href="/assets/hero-metro.jpg">
-<link rel="stylesheet" href="/assets/site.css?v=20261227a">
+<link rel="stylesheet" href="/assets/site.css?v=20261229a">
 <script>
 /* Decide antes da primeira pintura se o filme do hero vai tocar (mesmas regras do script do filme) */
 (function(){try{var m=window.matchMedia,c=navigator.connection;
@@ -101,7 +104,7 @@ if(m&&m('(min-width: 821px)').matches&&!m('(prefers-reduced-motion: reduce)').ma
 </script>
 <script>
 /* Entrada com tecla: decide antes da primeira pintura. Só no computador (no celular o Google conta tela por cima como intrusiva). Pula se o link já veio com âncora (#contato etc.). */
-(function(){try{if(!location.hash&&window.matchMedia&&matchMedia('(min-width: 821px)').matches)document.documentElement.classList.add('pre');}catch(e){}})();
+(function(){try{if(sessionStorage.getItem('ns-lg')){sessionStorage.removeItem('ns-lg');return;}}catch(e){}try{if(!location.hash&&window.matchMedia&&matchMedia('(min-width: 821px)').matches)document.documentElement.classList.add('pre');}catch(e){}})();
 </script>
 <style>
 /* ENTRADA COM TECLA. Tela escura por cima do site: a tecla (gangorra + moldura de tubo + olho do logo) acende a placa e o site aparece. Sem JS a tela nem existe (só aparece com html.pre). */
@@ -202,6 +205,7 @@ if(document.documentElement.classList.contains('pre'))NeonRevela(document.getEle
       <a class="nl" href="/projetos/">Projetos</a>
       <a class="nl" href="/quem-somos/">Quem somos</a>
       <a class="nl" href="/loja/">Loja</a>
+      <a class="lg" href="/en/" hreflang="en" lang="en" aria-label="PT EN: view this site in English"><span class="on">PT</span><span>EN</span></a>
       <button class="mbtn" type="button" aria-expanded="false" aria-controls="menu-cel">Menu</button>
       <a class="btn btn-p btn-s" href="https://wa.me/5511999392800?text=Oi%21%20Vi%20o%20site%20da%20Neon%20Scripts%20e%20queria%20conversar%20sobre%20o%20meu%20neg%C3%B3cio%20%3D%29">Fale com a gente</a>
     </div>
@@ -310,8 +314,8 @@ NeonRevela(sv,{dir:'down',from:'center',colors:['#FF2E9A','#2E8CFF'],dur:2200,de
     <div class="pe"><span class="sm">contato@neonscripts.com.br</span><a class="btn" href="https://wa.me/5511999392800?text=Oi%21%20Vi%20o%20site%20da%20Neon%20Scripts%20e%20queria%20conversar%20sobre%20o%20meu%20neg%C3%B3cio%20%3D%29">Chamar no WhatsApp</a></div>
   </div>
 </div>
-<script src="/assets/site.js?v=20261208a"></script>
-<script type="module">if(document.querySelector('#hero.o3'))import('/assets/olho-mecanico.js?v=20261119a');</script>
+<script src="/assets/site.js?v=20261229a"></script>
+<script type="module">if(document.querySelector('#hero.o3'))import('/assets/olho-mecanico.js?v=20261229a');</script>
 <script type="module" src="/assets/neon-personagem.js?v=20261227b"></script>
 </body>
 </html>
