@@ -1,0 +1,5 @@
+[
+ {"data":"2026-12-31","hora":"15:00","tipo":"carrossel","arquivos":["01.jpg","02.jpg","03.jpg","04.jpg","05.jpg","06.jpg","07.jpg"],"pasta":"2026-12-31_carrossel_virada","legenda":"2026-12-31_carrossel_virada/legenda.txt"},
+ {"data":"2027-01-02","hora":"15:00","tipo":"carrossel","arquivos":["01.jpg","02.jpg","03.jpg","04.jpg","05.jpg","06.jpg","07.jpg","08.jpg","09.jpg"],"pasta":"2027-01-02_carrossel_o-que-vem","legenda":"2027-01-02_carrossel_o-que-vem/legenda.txt"},
+ {"data":"2027-01-16","hora":"15:00","tipo":"carrossel","arquivos":["01.jpg","02.jpg","03.jpg","04.jpg","05.jpg","06.jpg","07.jpg"],"pasta":"2027-01-16_carrossel_google","legenda":"2027-01-16_carrossel_google/legenda.txt"}
+]
