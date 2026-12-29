@@ -65,3 +65,6 @@
   var io=new IntersectionObserver(function(es){if(es[0].isIntersecting){r.classList.add('on');io.disconnect();}},{threshold:.25});
   io.observe(r);
 })();
+
+/* Botão de idioma: quem troca de língua não passa de novo pela entrada com tecla (2026-12-29) */
+document.querySelectorAll('.lg').forEach(function(a){a.addEventListener('click',function(){try{sessionStorage.setItem('ns-lg','1');}catch(e){}});});

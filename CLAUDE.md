@@ -26,6 +26,13 @@ Site institucional da Neon Scripts (marca, site, inteligência e sistemas para p
 - Rodapé (Brenno, 2026-11-12, "tubo que acende"): 4 tópicos fixos em todas as páginas, exceto a home e a loja: Neon Scripts (texto curto), Serviços (Marca, Site, Inteligência, Sistemas, cada um com link para a sua página; desde 2026-12-27, Consultorias saiu), Clientes e Fale conosco (WhatsApp, e-mail, Instagram). A linha de cima é um tubo de neon que se desenha quando o rodapé aparece, e os títulos acendem um por um em rosa, roxo, azul e ciano. Mesmo bloco em `assets/site.css` e `assets/paginas.css`, e o script no fim de `site.js` e `paginas.js`.
 - Cliente novo = um item a mais no carrossel da home e uma página em `/clientes/`. Nada de número ou depoimento inventado.
 
+## Versão em inglês (`/en/`, desde 2026-12-29)
+- Botão "PT | EN" (`.lg`) no topo de todas as páginas, menos a loja, que fica só em português. O idioma da página fica aceso. É um link para a página irmã, sem tradutor automático e sem redirecionar sozinho.
+- Cada página em português tem uma irmã em `/en/` com endereço em inglês (`/servicos/` › `/en/services/`, `/quem-somos/` › `/en/about/`, `/clientes/` › `/en/clients/`, `/projetos/` › `/en/projects/`). As duas trazem os 3 links `hreflang` (pt-BR, en, x-default).
+- **Mudou texto em português, mudar também na página em inglês.** Página nova = as duas versões, os `hreflang` e as duas linhas no `sitemap.xml`.
+- CSS e JS são os mesmos. Textos que vêm de JS olham `document.documentElement.lang` (`site.js`, `olho-mecanico.js`, `neon-personagem.js`). No chat (`neon-chat.js`), frase nova ou alterada entra também no dicionário `T`. Em inglês a IA do chat fica desligada e a dúvida sem resposta vai para o WhatsApp.
+- Frase principal em inglês: "Every business deserves its name in lights." Serviços: Branding, Websites, Insights, Systems.
+
 ## Loja de skills (`/loja/`)
 - Página única em `loja/index.html`, com CSS e JS embutidos. As 7 skills ficam na lista `SKILLS` e cada uma abre a sua página por âncora (`/loja/#neon-cores`).
 - Preço único: R$ 20 por skill, sem combos (Brenno, 2026-11-10). Sem promessa de "12 meses de atualização" nem de "uso em clientes".

@@ -1,4 +1,5 @@
 import * as THREE from '/assets/vendor/three-0.169.0/three.module.min.js';
+const EN = document.documentElement.lang === 'en';
 
 /* Neon, a personagem do site (2026-11-12): o olho da logo em tubo de neon 3D, com sobrancelha de mola.
    Fica no canto de baixo à direita. Reage (olha o mouse, pisca, muda de cara por seção, leva susto, fica com sono)
@@ -52,7 +53,7 @@ function inicia() {
   const caixa = document.createElement('button');
   caixa.type = 'button';
   caixa.className = 'neonp';
-  caixa.setAttribute('aria-label', 'Conversar com o Neon');
+  caixa.setAttribute('aria-label', EN ? 'Chat with Neon' : 'Conversar com o Neon');
   caixa.setAttribute('aria-expanded', 'false');
   caixa.setAttribute('aria-controls', 'neon-chat');
   const canvas = document.createElement('canvas');
@@ -154,14 +155,14 @@ function inicia() {
   addEventListener('scroll', () => { ultMexe = performance.now(); if (dormindo) { dormindo = false; pede(); } }, {passive: true});
   /* clique: susto, depois abre ou fecha o chat */
   const oi = document.createElement('p');
-  oi.className = 'neonp-oi some'; oi.textContent = 'Oi, posso te ajudar?';
+  oi.className = 'neonp-oi some'; oi.textContent = EN ? 'Hi, can I help you?' : 'Oi, posso te ajudar?';
   document.body.appendChild(oi);
   let chat = null, conversou = false;
   const escondeOi = () => oi.classList.add('some');
   const clica = () => {
     conversou = true; escondeOi();
     sente('susto', 600); setTimeout(() => sente('animado', 1800), 600); puloV += .06;
-    (chat || (chat = import(new URL('neon-chat.js?v=20261227a', import.meta.url).href)))
+    (chat || (chat = import(new URL('neon-chat.js?v=20261229a', import.meta.url).href)))
       .then(m => m.alterna({sente, botao: caixa}))
       .catch(() => { chat = null; location.href = 'https://wa.me/5511999392800'; });
   };

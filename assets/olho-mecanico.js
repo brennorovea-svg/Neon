@@ -164,10 +164,10 @@ composer.addPass(new UnrealBloomPass(new THREE.Vector2(256,256),.5,.35,.9));comp
 /* =================== etiquetas =================== */
 const EN=document.documentElement.lang==='en';
 const PARTS=[
-  {k:'face',href:'/servicos/marca-e-identidade-visual/',n:'01',t:EN?'Branding':'Marca',c:'#B0DCFF',dx:-150,dy:-90},
-  {k:'iris',href:'/servicos/site-para-pequeno-negocio/',n:'02',t:EN?'Websites':'Site',c:'#FF8CC6',dx:20,dy:-160},
-  {k:'sensor',href:'/servicos/relatorio-de-vendas/',n:'03',t:EN?'Insights':'Inteligência',c:'#40E6DC',dx:-70,dy:150},
-  {k:'motor',href:'/servicos/sistema-de-comandas/',n:'04',t:EN?'Systems':'Sistemas',c:'#A24BFF',dx:20,dy:120},
+  {k:'face',href:EN?'/en/services/branding/':'/servicos/marca-e-identidade-visual/',n:'01',t:EN?'Branding':'Marca',c:'#B0DCFF',dx:-150,dy:-90},
+  {k:'iris',href:EN?'/en/services/small-business-websites/':'/servicos/site-para-pequeno-negocio/',n:'02',t:EN?'Websites':'Site',c:'#FF8CC6',dx:20,dy:-160},
+  {k:'sensor',href:EN?'/en/services/sales-reports/':'/servicos/relatorio-de-vendas/',n:'03',t:EN?'Insights':'Inteligência',c:'#40E6DC',dx:-70,dy:150},
+  {k:'motor',href:EN?'/en/services/order-system/':'/servicos/sistema-de-comandas/',n:'04',t:EN?'Systems':'Sistemas',c:'#A24BFF',dx:20,dy:120},
 ];
 const etqs=document.getElementById('etqs'),fios=document.getElementById('fios');let hov=null;
 PARTS.forEach(p=>{p.el=document.createElement('a');p.el.href=p.href;p.el.className='etq';p.el.style.setProperty('--c',p.c);p.el.innerHTML=`<span>${p.n}</span><b>${p.t}</b>`;etqs.appendChild(p.el);
