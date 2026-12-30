@@ -44,7 +44,7 @@ const T = {
   "Onde vocês atendem?": "Where do you work?",
   "A gente é de São Paulo. Dá pra fazer quase tudo online, e quando o projeto pede, a gente vai até você.": "We’re from São Paulo, Brazil. Almost everything can be done online, and when the project calls for it, we come to you.",
   "Quem já é cliente?": "Who are your clients?",
-  "Naruá, Makiolki, Granola Pura e Core Health. Na página de Projetos dá pra ver o site de cada um.": "Naruá, Makiolki, Granola Pura and Core Health. You can see each one’s website on the Projects page.",
+  "Naruá, Makiolki, Granola Pura, Core Health e Contorno. Na página de Projetos dá pra ver o site de cada um.": "Naruá, Makiolki, Granola Pura, Core Health and Contorno. You can see each one’s website on the Projects page.",
   "Ver os projetos": "See the projects",
   "Faz! Cardápio digital com pedido direto no WhatsApp: o cliente escolhe e você recebe tudo organizado.": "We do! A digital menu with orders straight to WhatsApp: customers choose and you get everything organized.",
   "O foco da gente é marca, site e sistema. Mas a marca já sai pronta pra usar no Instagram também. Se quiser, nossa equipe te explica melhor.": "Our focus is branding, websites and systems. But your brand comes ready to use on Instagram too. Our team can tell you more if you like.",
@@ -120,8 +120,8 @@ const DUVIDAS = {
     r: () => 'Dá sim. O projeto é seu, com a documentação toda. E se precisar de ajuste, é só chamar a gente.'},
   onde: {rot: 'Onde vocês atendem?', chaves: ['onde', 'cidade', 'atende', 'presencial', 'visita', 'sao paulo', ' sp ', 'online'],
     r: () => 'A gente é de São Paulo. Dá pra fazer quase tudo online, e quando o projeto pede, a gente vai até você.'},
-  clientes: {rot: 'Quem já é cliente?', chaves: ['cliente', 'portfolio', 'exemplo', 'trabalho', 'projeto', 'narua', 'granola', 'makiolki', 'core health'],
-    r: () => 'Naruá, Makiolki, Granola Pura e Core Health. Na página de Projetos dá pra ver o site de cada um.', link: ['Ver os projetos', '/projetos/']},
+  clientes: {rot: 'Quem já é cliente?', chaves: ['cliente', 'portfolio', 'exemplo', 'trabalho', 'projeto', 'narua', 'granola', 'makiolki', 'core health', 'contorno'],
+    r: () => 'Naruá, Makiolki, Granola Pura, Core Health e Contorno. Na página de Projetos dá pra ver o site de cada um.', link: ['Ver os projetos', '/projetos/']},
   cardapio: {chaves: ['cardapio', 'menu', 'delivery', 'pedido', 'ifood'],
     r: () => 'Faz! Cardápio digital com pedido direto no WhatsApp: o cliente escolhe e você recebe tudo organizado.'},
   insta: {chaves: ['instagram', 'post', 'redes', 'social', 'stories', 'reels'],
@@ -135,7 +135,7 @@ if (EN) Object.entries({
   como: ['how does', 'how it works', 'process', 'step', 'start'],
   depois: ['change', 'edit', 'update', 'maintenance', 'later', 'after'],
   onde: ['where', 'city', 'remote', 'online', 'visit', 'location', 'sao paulo', 'brazil'],
-  clientes: ['client', 'portfolio', 'example', 'your work', 'project', 'narua', 'granola', 'makiolki', 'core health'],
+  clientes: ['client', 'portfolio', 'example', 'your work', 'project', 'narua', 'granola', 'makiolki', 'core health', 'contorno'],
   cardapio: ['menu', 'delivery', 'order'],
   insta: ['instagram', 'post', 'social', 'stories', 'reels']
 }).forEach(([k, v]) => { DUVIDAS[k].chaves = v; });
