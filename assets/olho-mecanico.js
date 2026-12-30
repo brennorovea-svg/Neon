@@ -162,11 +162,12 @@ const composer=new EffectComposer(renderer);composer.addPass(new RenderPass(scen
 composer.addPass(new UnrealBloomPass(new THREE.Vector2(256,256),.5,.35,.9));composer.addPass(new OutputPass());
 
 /* =================== etiquetas =================== */
+const EN=document.documentElement.lang==='en';
 const PARTS=[
-  {k:'face',href:'/servicos/marca-e-identidade-visual/',n:'01',t:'Marca',c:'#B0DCFF',dx:-150,dy:-90},
-  {k:'iris',href:'/servicos/site-para-pequeno-negocio/',n:'02',t:'Site',c:'#FF8CC6',dx:20,dy:-160},
-  {k:'sensor',href:'/servicos/relatorio-de-vendas/',n:'03',t:'Inteligência',c:'#40E6DC',dx:-70,dy:150},
-  {k:'motor',href:'/servicos/sistema-de-comandas/',n:'04',t:'Sistemas',c:'#A24BFF',dx:20,dy:120},
+  {k:'face',href:EN?'/en/services/branding/':'/servicos/marca-e-identidade-visual/',n:'01',t:EN?'Branding':'Marca',c:'#B0DCFF',dx:-150,dy:-90},
+  {k:'iris',href:EN?'/en/services/small-business-websites/':'/servicos/site-para-pequeno-negocio/',n:'02',t:EN?'Websites':'Site',c:'#FF8CC6',dx:20,dy:-160},
+  {k:'sensor',href:EN?'/en/services/sales-reports/':'/servicos/relatorio-de-vendas/',n:'03',t:EN?'Insights':'Inteligência',c:'#40E6DC',dx:-70,dy:150},
+  {k:'motor',href:EN?'/en/services/order-system/':'/servicos/sistema-de-comandas/',n:'04',t:EN?'Systems':'Sistemas',c:'#A24BFF',dx:20,dy:120},
 ];
 const etqs=document.getElementById('etqs'),fios=document.getElementById('fios');let hov=null;
 PARTS.forEach(p=>{p.el=document.createElement('a');p.el.href=p.href;p.el.className='etq';p.el.style.setProperty('--c',p.c);p.el.innerHTML=`<span>${p.n}</span><b>${p.t}</b>`;etqs.appendChild(p.el);
@@ -238,7 +239,7 @@ function frame(now){
   for(const s of [-1,1]){const r=back.userData['rod'+s];r.position.z=.05+(RM?0:.06+.06*Math.sin(tt*2.2+(s>0?0:Math.PI)))+.08*flash;}
   const pulse=RM?0:.5+.5*Math.sin(tt*2);
   sens.userData.glow.material.opacity=.3+.25*pulse+.45*flash+HL.sensor*.4;sens.userData.core.scale.setScalar(1+.12*pulse+.25*flash);
-  if(hud)hud.textContent=`abertura f/${(1.4+ (1-ap)*6.6).toFixed(1)} · foco ${(0.8+look.x*.6+1).toFixed(2)} m · ${mode===2?'aberto':'fechado'}`;
+  if(hud)hud.textContent=`${EN?'aperture':'abertura'} f/${(1.4+ (1-ap)*6.6).toFixed(1)} · ${EN?'focus':'foco'} ${(0.8+look.x*.6+1).toFixed(2)} m · ${mode===2?(EN?'open':'aberto'):(EN?'closed':'fechado')}`;
   root.updateMatrixWorld(true);composer.render();
   const show=S.lab>.5;
   PARTS.forEach(p=>{const [ax,ay]=toScreen(anchor(p.k));if(!isFinite(ax)||!isFinite(ay))return;let lx=ax+p.dx,ly=ay+p.dy;

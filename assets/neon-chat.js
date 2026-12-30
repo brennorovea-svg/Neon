@@ -3,20 +3,97 @@
    pronta para o WhatsApp. Texto digitado procura por palavra-chave nas respostas prontas; se não achar,
    oferece mandar a pergunta para a equipe. Voz da marca: "a gente", calorosa, curta, sem emoji. */
 
+/* Inglês (2026-12-29): nas páginas de /en/ o texto passa por t(), que troca a frase em português pela do dicionário T.
+   Frase nova ou alterada aqui precisa entrar no T também. */
+const EN = document.documentElement.lang === 'en';
+const T = {
+  "Um site": "A website",
+  "Um sistema": "A system",
+  "Marca": "Branding",
+  "Consultoria": "Consulting",
+  "Boa! Site é a vitrine que trabalha de madrugada. A gente faz site rápido, bonito no celular e com o WhatsApp a um toque.": "Nice! A website is the shop window that works all night. We make them fast, beautiful on phones and with WhatsApp one tap away.",
+  "E hoje, o que você já tem?": "And what do you have today?",
+  "Só Instagram": "Just Instagram",
+  "Um site antigo": "An old website",
+  "Nada ainda": "Nothing yet",
+  "Sistema é pra tirar o caderno e a dor de cabeça da rotina: comanda, pedido, estoque, relatório de vendas.": "A system takes the notebook and the headaches out of your day: orders, stock, sales reports.",
+  "Hoje você controla tudo como?": "How do you keep track of everything today?",
+  "No caderno ou papel": "Notebook or paper",
+  "Numa planilha": "A spreadsheet",
+  "Em outro sistema": "Another system",
+  "Marca é o jeito que o bairro te reconhece de longe. Logo, cores e um manual simples pra usar em tudo.": "Your brand is how the neighborhood spots you from afar. A logo, colors and a simple guide to use everywhere.",
+  "Você já tem logo?": "Do you already have a logo?",
+  "Tenho, mas quero refazer": "Yes, but I want to redo it",
+  "Ainda não tenho": "Not yet",
+  "Consultoria é a gente sentar do seu lado, entender a rotina e mostrar onde a tecnologia ajuda de verdade.": "Consulting means we sit down with you, understand your routine and show you where technology really helps.",
+  "Onde o calo aperta mais?": "Where does it hurt most?",
+  "Vender mais": "Selling more",
+  "Organizar a rotina": "Organizing the routine",
+  "Atender melhor": "Serving customers better",
+  "Este mês": "This month",
+  "Nos próximos meses": "In the next few months",
+  "Só pesquisando por enquanto": "Just looking for now",
+  "Quanto custa?": "How much does it cost?",
+  "Depende do que o seu negócio precisa. Tem desde um site simples até sistema sob medida. Nossa equipe te passa o valor certinho no WhatsApp, sem compromisso.": "It depends on what your business needs, from a simple website to a custom system. Our team will give you the exact price on WhatsApp, no strings attached.",
+  "Quanto tempo leva?": "How long does it take?",
+  "A entrega é ágil e alinhada à sua necessidade. O prazo a gente combina antes de começar, e sistema sob medida pede uma conversa mais longa. O primeiro retorno da nossa equipe sai em até 24h.": "Delivery is agile and fits your needs. We agree on the timeline before we start, and custom systems call for a longer conversation. You’ll hear back from our team within 24 hours.",
+  "Como funciona?": "How does it work?",
+  "Primeiro a gente conversa e entende o seu negócio. Depois manda uma proposta clara. Aí faz, te mostra, ajusta e coloca no ar. Você acompanha tudo.": "First we talk and get to know your business. Then we send a clear proposal. After that we build it, show you, adjust it and take it live. You follow every step.",
+  "Dá pra mexer depois?": "Can I change it later?",
+  "Dá sim. O projeto é seu, com a documentação toda. E se precisar de ajuste, é só chamar a gente.": "Yes. The project is yours, with all the documentation. And if you need a change, just message us.",
+  "Onde vocês atendem?": "Where do you work?",
+  "A gente é de São Paulo. Dá pra fazer quase tudo online, e quando o projeto pede, a gente vai até você.": "We’re from São Paulo, Brazil. Almost everything can be done online, and when the project calls for it, we come to you.",
+  "Quem já é cliente?": "Who are your clients?",
+  "Naruá, Makiolki, Granola Pura, Core Health e Contorno. Na página de Projetos dá pra ver o site de cada um.": "Naruá, Makiolki, Granola Pura, Core Health and Contorno. You can see each one’s website on the Projects page.",
+  "Ver os projetos": "See the projects",
+  "Faz! Cardápio digital com pedido direto no WhatsApp: o cliente escolhe e você recebe tudo organizado.": "We do! A digital menu with orders straight to WhatsApp: customers choose and you get everything organized.",
+  "O foco da gente é marca, site e sistema. Mas a marca já sai pronta pra usar no Instagram também. Se quiser, nossa equipe te explica melhor.": "Our focus is branding, websites and systems. But your brand comes ready to use on Instagram too. Our team can tell you more if you like.",
+  "Conversa com o Neon": "Chat with Neon",
+  "da Neon Scripts · responde na hora": "from Neon Scripts · replies right away",
+  "Fechar conversa": "Close chat",
+  "Ou escreva sua pergunta": "Or type your question",
+  "Escreva sua pergunta": "Type your question",
+  "Enviar": "Send",
+  "Oi, eu sou o Neon! O que vamos desenvolver hoje?": "Hi, I’m Neon! What are we building today?",
+  "Só tirar uma dúvida": "I just have a question",
+  "Me passa o @ do Instagram do seu negócio ou o nome da marca. Assim nossa equipe já dá uma olhada antes de te responder.": "Send me your business’s Instagram @ or the brand name. That way our team can take a look before replying.",
+  "Ainda não tenho marca": "I don’t have a brand yet",
+  "Ex.: @seunegocio ou Nome da marca": "E.g. @yourbusiness or Brand name",
+  "Anotado!": "Got it!",
+  "Anotado. E pra quando você precisa?": "Got it. And when do you need it?",
+  "Fechou! Montei a mensagem pra nossa equipe. É só tocar no botão verde que ela já vai pronta no WhatsApp.": "Done! I wrote the message for our team. Just tap the green button and it opens ready on WhatsApp.",
+  "Mensagem pronta": "Message ready",
+  "Mandar pra nossa equipe no WhatsApp": "Send to our team on WhatsApp",
+  "Tenho uma dúvida": "I have a question",
+  "Começar de novo": "Start over",
+  "A gente responde em horário comercial.": "We reply during business hours, São Paulo time.",
+  "Pode perguntar! Escolhe uma ou escreve aqui embaixo.": "Go ahead! Pick one or type below.",
+  "Claro. Qual é a dúvida?": "Sure. What’s your question?",
+  "Falar com a nossa equipe": "Talk to our team",
+  "Mais alguma coisa?": "Anything else?",
+  "Outra dúvida": "Another question",
+  "Quero um orçamento": "I want a quote",
+  "Essa eu ainda não sei responder. Mas a nossa equipe sabe!": "I can’t answer that one yet. But our team can!",
+  "Quer mandar a sua pergunta pra equipe? Ela já vai escrita.": "Want to send your question to the team? It’s already written.",
+  "Ver as dúvidas comuns": "See common questions"
+};
+const t = s => (EN && T[s]) || s;
+
 const WA = '5511999392800';
 /* Preços dos pacotes no chat: desligado até o Brenno decidir. Ligar = trocar para true. */
 const MOSTRA_PRECO = false;
 
 /* IA (Haiku 5.5, função neon-site-chat no Supabase): só para texto livre que as respostas prontas não cobrem.
    Desligar = IA_URL vazio; aí volta a oferecer o WhatsApp direto. */
-const IA_URL = 'https://eqpecumfyzpijocjyhqw.supabase.co/functions/v1/neon-site-chat';
+/* Em inglês a IA fica desligada (as instruções dela são em português): sem resposta pronta, vai para o WhatsApp. */
+const IA_URL = EN ? '' : 'https://eqpecumfyzpijocjyhqw.supabase.co/functions/v1/neon-site-chat';
 const IA_MAX = 8; // perguntas à IA por visita
 let iaUsos = 0;
 const iaHist = []; // só o que foi conversado no texto livre
 
 const RM = matchMedia('(prefers-reduced-motion: reduce)').matches;
 const linkWa = txt => 'https://wa.me/' + WA + '?text=' + encodeURIComponent(txt);
-const INICIO_MSG = 'Oi! Vim pelo site e falei com o Neon.';
+const INICIO_MSG = EN ? 'Hi! I came from the website and talked to Neon.' : 'Oi! Vim pelo site e falei com o Neon.';
 
 const SERVICOS = {
   site: {rot: 'Um site', oQue: 'um site', fala: 'Boa! Site é a vitrine que trabalha de madrugada. A gente faz site rápido, bonito no celular e com o WhatsApp a um toque.',
@@ -43,13 +120,25 @@ const DUVIDAS = {
     r: () => 'Dá sim. O projeto é seu, com a documentação toda. E se precisar de ajuste, é só chamar a gente.'},
   onde: {rot: 'Onde vocês atendem?', chaves: ['onde', 'cidade', 'atende', 'presencial', 'visita', 'sao paulo', ' sp ', 'online'],
     r: () => 'A gente é de São Paulo. Dá pra fazer quase tudo online, e quando o projeto pede, a gente vai até você.'},
-  clientes: {rot: 'Quem já é cliente?', chaves: ['cliente', 'portfolio', 'exemplo', 'trabalho', 'projeto', 'narua', 'granola', 'makiolki', 'core health'],
-    r: () => 'Naruá, Makiolki, Granola Pura e Core Health. Na página de Projetos dá pra ver o site de cada um.', link: ['Ver os projetos', '/projetos/']},
+  clientes: {rot: 'Quem já é cliente?', chaves: ['cliente', 'portfolio', 'exemplo', 'trabalho', 'projeto', 'narua', 'granola', 'makiolki', 'core health', 'contorno'],
+    r: () => 'Naruá, Makiolki, Granola Pura, Core Health e Contorno. Na página de Projetos dá pra ver o site de cada um.', link: ['Ver os projetos', '/projetos/']},
   cardapio: {chaves: ['cardapio', 'menu', 'delivery', 'pedido', 'ifood'],
     r: () => 'Faz! Cardápio digital com pedido direto no WhatsApp: o cliente escolhe e você recebe tudo organizado.'},
   insta: {chaves: ['instagram', 'post', 'redes', 'social', 'stories', 'reels'],
     r: () => 'O foco da gente é marca, site e sistema. Mas a marca já sai pronta pra usar no Instagram também. Se quiser, nossa equipe te explica melhor.'}
 };
+
+/* palavras-chave em inglês */
+if (EN) Object.entries({
+  preco: ['price', 'cost', 'how much', 'quote', 'expensive', 'cheap', 'budget', 'fee'],
+  prazo: ['how long', 'deadline', 'timeline', 'when', 'fast', 'week', 'days', 'time'],
+  como: ['how does', 'how it works', 'process', 'step', 'start'],
+  depois: ['change', 'edit', 'update', 'maintenance', 'later', 'after'],
+  onde: ['where', 'city', 'remote', 'online', 'visit', 'location', 'sao paulo', 'brazil'],
+  clientes: ['client', 'portfolio', 'example', 'your work', 'project', 'narua', 'granola', 'makiolki', 'core health', 'contorno'],
+  cardapio: ['menu', 'delivery', 'order'],
+  insta: ['instagram', 'post', 'social', 'stories', 'reels']
+}).forEach(([k, v]) => { DUVIDAS[k].chaves = v; });
 
 const CSS = `.neonc{position:fixed;z-index:65;right:max(16px,env(safe-area-inset-right));bottom:118px;width:min(380px,calc(100vw - 32px));height:min(560px,calc(100vh - 150px));display:flex;flex-direction:column;background:#0d0826;color:#F4EFFF;border:1px solid rgba(162,75,255,.35);border-radius:20px;overflow:hidden;font-family:'Exo 2',system-ui,sans-serif;font-size:16px;line-height:1.5;text-align:left;
 box-shadow:0 0 0 1px rgba(255,46,154,.12),0 20px 60px rgba(0,0,0,.55),0 0 40px rgba(162,75,255,.18);transform-origin:calc(100% - 50px) 100%;transition:opacity 220ms cubic-bezier(.22,1,.36,1),transform 220ms cubic-bezier(.22,1,.36,1)}
@@ -106,11 +195,11 @@ function monta() {
   painel.className = 'neonc fechado';
   painel.id = 'neon-chat';
   painel.setAttribute('role', 'dialog');
-  painel.setAttribute('aria-label', 'Conversa com o Neon');
-  painel.innerHTML = '<div class="neonc-cab"><div><b>Neon</b><span>da Neon Scripts · responde na hora</span></div>'
-    + '<button class="neonc-x" type="button" aria-label="Fechar conversa">×</button></div>'
+  painel.setAttribute('aria-label', t('Conversa com o Neon'));
+  painel.innerHTML = '<div class="neonc-cab"><div><b>Neon</b><span>' + t('da Neon Scripts · responde na hora') + '</span></div>'
+    + '<button class="neonc-x" type="button" aria-label="' + t('Fechar conversa') + '">×</button></div>'
     + '<div class="neonc-log" aria-live="polite"></div>'
-    + '<form class="neonc-campo" autocomplete="off"><input type="text" maxlength="300" placeholder="Ou escreva sua pergunta" aria-label="Escreva sua pergunta"><button type="submit">Enviar</button></form>';
+    + '<form class="neonc-campo" autocomplete="off"><input type="text" maxlength="300" placeholder="' + t('Ou escreva sua pergunta') + '" aria-label="' + t('Escreva sua pergunta') + '"><button type="submit">' + t('Enviar') + '</button></form>';
   document.body.appendChild(painel);
   log = painel.querySelector('.neonc-log');
   inp = painel.querySelector('input');
@@ -140,7 +229,7 @@ function ela(txts, humor) {
   return txts.reduce((p, txt) => p.then(() => new Promise(ok => {
     const dig = document.createElement('div'); dig.className = 'neonc-dig'; dig.innerHTML = '<i></i><i></i><i></i>';
     dig.setAttribute('aria-hidden', 'true'); log.appendChild(dig); rola();
-    setTimeout(() => { dig.remove(); const d = document.createElement('p'); d.className = 'neonc-m ela'; d.textContent = txt; log.appendChild(d); rola(); ok(); },
+    setTimeout(() => { dig.remove(); const d = document.createElement('p'); d.className = 'neonc-m ela'; d.textContent = t(txt); log.appendChild(d); rola(); ok(); },
       RM ? 120 : Math.min(1100, 380 + txt.length * 9));
   })), Promise.resolve());
 }
@@ -148,18 +237,18 @@ function opcoes(lista) {
   const box = document.createElement('div'); box.className = 'neonc-ops';
   lista.forEach(o => {
     if (o.href) {
-      const a = document.createElement('a'); a.className = 'neonc-op' + (o.wa ? ' neonc-wa' : ''); a.href = o.href; a.textContent = o.rot;
+      const a = document.createElement('a'); a.className = 'neonc-op' + (o.wa ? ' neonc-wa' : ''); a.href = o.href; a.textContent = t(o.rot);
       if (o.wa) { a.target = '_blank'; a.rel = 'noopener'; }
       box.appendChild(a); return;
     }
-    const b = document.createElement('button'); b.type = 'button'; b.className = 'neonc-op'; b.textContent = o.rot;
-    b.addEventListener('click', () => { if (ocupado) return; eu(o.rot); o.ir(); });
+    const b = document.createElement('button'); b.type = 'button'; b.className = 'neonc-op'; b.textContent = t(o.rot);
+    b.addEventListener('click', () => { if (ocupado) return; eu(t(o.rot)); o.ir(); });
     box.appendChild(b);
   });
   log.appendChild(box); rola();
 }
 const passo = fn => async (...a) => { ocupado = true; try { await fn(...a); } finally { ocupado = false; } };
-const recomeca = () => { log.innerHTML = ''; inp.placeholder = 'Ou escreva sua pergunta'; inicio(); };
+const recomeca = () => { log.innerHTML = ''; inp.placeholder = t('Ou escreva sua pergunta'); inicio(); };
 const wa = (rot, txt) => ({rot, href: linkWa(txt), wa: true});
 
 const inicio = passo(async () => {
@@ -173,12 +262,12 @@ const servico = passo(async k => {
   pedido.esperaMarca = true;
   await ela([SERVICOS[k].fala, 'Me passa o @ do Instagram do seu negócio ou o nome da marca. Assim nossa equipe já dá uma olhada antes de te responder.'], 'curioso');
   opcoes([{rot: 'Ainda não tenho marca', ir: () => marca(null)}]);
-  inp.placeholder = 'Ex.: @seunegocio ou Nome da marca';
+  inp.placeholder = t('Ex.: @seunegocio ou Nome da marca');
   inp.focus({preventScroll: true});
 });
 const marca = passo(async m => {
   pedido.esperaMarca = false; pedido.marca = m;
-  inp.placeholder = 'Ou escreva sua pergunta';
+  inp.placeholder = t('Ou escreva sua pergunta');
   if (m) await ela(['Anotado!'], 'carinho');
   await pergunta2();
 });
@@ -193,32 +282,33 @@ const situacao = passo(async o => {
   opcoes(PRAZOS.map(p => ({rot: p, ir: () => prazo(p)})));
 });
 const prazo = passo(async p => {
-  const neg = pedido.marca ? ' Meu negócio: ' + pedido.marca + '.' : ' Ainda não tenho marca.';
-  const msg = INICIO_MSG + ' Quero ' + SERVICOS[pedido.servico].oQue + '.' + neg + ' Hoje: ' + pedido.hoje.toLowerCase() + '. Prazo: ' + p.toLowerCase() + '.';
+  const neg = EN ? (pedido.marca ? ' My business: ' + pedido.marca + '.' : ' I don’t have a brand yet.') : pedido.marca ? ' Meu negócio: ' + pedido.marca + '.' : ' Ainda não tenho marca.';
+  const msg = EN ? INICIO_MSG + ' I’m looking for: ' + t(SERVICOS[pedido.servico].rot).toLowerCase() + '.' + neg + ' Today: ' + t(pedido.hoje).toLowerCase() + '. Timing: ' + t(p).toLowerCase() + '.'
+    : INICIO_MSG + ' Quero ' + SERVICOS[pedido.servico].oQue + '.' + neg + ' Hoje: ' + pedido.hoje.toLowerCase() + '. Prazo: ' + p.toLowerCase() + '.';
   await ela(['Fechou! Montei a mensagem pra nossa equipe. É só tocar no botão verde que ela já vai pronta no WhatsApp.'], 'animado');
-  const d = document.createElement('p'); d.className = 'neonc-m pronta'; d.innerHTML = '<i>Mensagem pronta</i>'; d.append(msg); log.appendChild(d);
+  const d = document.createElement('p'); d.className = 'neonc-m pronta'; d.innerHTML = '<i>' + t('Mensagem pronta') + '</i>'; d.append(msg); log.appendChild(d);
   opcoes([wa('Mandar pra nossa equipe no WhatsApp', msg), {rot: 'Tenho uma dúvida', ir: () => duvidas(false)}, {rot: 'Começar de novo', ir: recomeca}]);
   await ela(['A gente responde em horário comercial.']);
 });
 const duvidas = passo(async primeira => {
   await ela([primeira ? 'Pode perguntar! Escolhe uma ou escreve aqui embaixo.' : 'Claro. Qual é a dúvida?'], 'pensando');
-  opcoes([...Object.values(DUVIDAS).filter(d => d.rot).map(d => ({rot: d.rot, ir: () => responde(d)})), wa('Falar com a nossa equipe', INICIO_MSG + ' Queria tirar uma dúvida.')]);
+  opcoes([...Object.values(DUVIDAS).filter(d => d.rot).map(d => ({rot: d.rot, ir: () => responde(d)})), wa('Falar com a nossa equipe', INICIO_MSG + (EN ? ' I have a question.' : ' Queria tirar uma dúvida.'))]);
 });
 const responde = passo(async d => {
   await ela([d.r()], 'carinho');
   await ela(['Mais alguma coisa?']);
-  const ops = [{rot: 'Outra dúvida', ir: () => duvidas(false)}, {rot: 'Quero um orçamento', ir: recomeca}, wa('Falar com a nossa equipe', INICIO_MSG + ' Queria conversar.')];
-  if (d.link) ops.unshift({rot: d.link[0], href: d.link[1]});
+  const ops = [{rot: 'Outra dúvida', ir: () => duvidas(false)}, {rot: 'Quero um orçamento', ir: recomeca}, wa('Falar com a nossa equipe', INICIO_MSG + (EN ? ' I’d like to talk.' : ' Queria conversar.'))];
+  if (d.link) ops.unshift({rot: d.link[0], href: EN ? '/en/projects/' : d.link[1]});
   opcoes(ops);
 });
 
 /* texto livre: procura por palavra-chave nas respostas prontas */
 const norm = s => s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '');
 function acha(txt) {
-  const t = ' ' + norm(txt) + ' ';
-  if (/quero|preciso|fazer|faz|criar|montar/.test(t)) for (const k of Object.keys(SERVICOS)) if (t.includes(' ' + k)) return {servico: k};
+  const q = ' ' + norm(txt) + ' ';
+  if ((EN ? /want|need|make|build|create|looking for/ : /quero|preciso|fazer|faz|criar|montar/).test(q)) for (const [k, w] of Object.entries(EN ? {site: ' website', sistema: ' system', marca: ' brand', consultoria: ' consulting'} : {site: ' site', sistema: ' sistema', marca: ' marca', consultoria: ' consultoria'})) if (q.includes(w)) return {servico: k};
   let melhor = null, pontos = 0;
-  for (const d of Object.values(DUVIDAS)) { const n = d.chaves.filter(c => t.includes(c)).length; if (n > pontos) { pontos = n; melhor = d; } }
+  for (const d of Object.values(DUVIDAS)) { const n = d.chaves.filter(c => q.includes(c)).length; if (n > pontos) { pontos = n; melhor = d; } }
   return melhor ? {duvida: melhor} : null;
 }
 async function escreveu(e) {
@@ -233,7 +323,7 @@ async function escreveu(e) {
   try {
     if (IA_URL && iaUsos < IA_MAX && await perguntaIa(txt)) return;
     await ela(['Essa eu ainda não sei responder. Mas a nossa equipe sabe!', 'Quer mandar a sua pergunta pra equipe? Ela já vai escrita.'], 'carinho');
-    opcoes([wa('Mandar pra nossa equipe no WhatsApp', INICIO_MSG + ' Minha dúvida: ' + txt), {rot: 'Ver as dúvidas comuns', ir: () => duvidas(false)}]);
+    opcoes([wa('Mandar pra nossa equipe no WhatsApp', INICIO_MSG + (EN ? ' My question: ' : ' Minha dúvida: ') + txt), {rot: 'Ver as dúvidas comuns', ir: () => duvidas(false)}]);
   } finally { ocupado = false; }
 }
 async function perguntaIa(txt) {
@@ -254,7 +344,7 @@ async function perguntaIa(txt) {
   iaHist.push({de: 'neon', texto: r.resposta});
   const d = document.createElement('p'); d.className = 'neonc-m ela'; d.textContent = r.resposta; log.appendChild(d); rola();
   sente(r.whatsapp ? 'animado' : 'carinho', 3000);
-  const msg = r.whatsapp && /^Oi! Vim pelo site/.test(r.mensagem_whatsapp || '') ? r.mensagem_whatsapp : INICIO_MSG + ' Minha dúvida: ' + txt;
+  const msg = r.whatsapp && /^Oi! Vim pelo site/.test(r.mensagem_whatsapp || '') ? r.mensagem_whatsapp : INICIO_MSG + (EN ? ' My question: ' : ' Minha dúvida: ') + txt;
   opcoes(r.whatsapp
     ? [wa('Mandar pra nossa equipe no WhatsApp', msg), {rot: 'Ver as dúvidas comuns', ir: () => duvidas(false)}]
     : [{rot: 'Quero um orçamento', ir: recomeca}, {rot: 'Ver as dúvidas comuns', ir: () => duvidas(false)}]);
